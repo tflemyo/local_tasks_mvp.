@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-lg-7">
+    <div class="card shadow-sm">
+      <div class="card-body text-center">
+        <h2 class="h4 mb-3">Invoice for Job #{{ job_id }}</h2>
+        <p class="mb-4">Secure your booking with a small deposit. This will be applied to your final total.</p>
+        <a class="btn btn-lg btn-success" href="{{ stripe_link }}" target="_blank">Pay Deposit via Stripe</a>
+        <p class="text-muted mt-3 small">Having trouble? Reply to our confirmation text or email and we’ll help.</p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

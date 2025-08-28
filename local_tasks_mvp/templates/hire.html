@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-lg-8">
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h2 class="h4 mb-3">Post a Job</h2>
+        <form method="POST">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">Your Name</label>
+              <input name="name" required class="form-control">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Contact (phone/email)</label>
+              <input name="contact" required class="form-control">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Category</label>
+              <select name="category" class="form-select">
+                <option>Handyman</option>
+                <option>Cleaning</option>
+                <option>Moving</option>
+                <option>Plumbing</option>
+                <option>Electrical</option>
+                <option>Yardwork</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">ZIP Code</label>
+              <input name="zip" required class="form-control">
+            </div>
+            <div class="col-12">
+              <label class="form-label">Details</label>
+              <textarea name="details" rows="4" class="form-control" placeholder="Describe the job, timing, access, etc."></textarea>
+            </div>
+          </div>
+          <div class="d-flex gap-2 mt-4">
+            <button class="btn btn-primary">Submit Job</button>
+            <a href="/" class="btn btn-outline-secondary">Cancel</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
